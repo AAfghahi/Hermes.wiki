@@ -33,7 +33,7 @@
 * index on `user id`
 * the app is going to heavily rely on pusher as a navigation tool. This is a rails gem found:  https://pusher.com/tutorials/location-ruby-rails-googlemaps
 
-### Workouts
+### `Workouts`
 | **column name**  |  **data type** | **details**                |
 |------------------|----------------|----------------------------
 | `id`             |  integer       | not null, primary key      |
@@ -44,7 +44,7 @@
 
 * index on `user_id`
 * index on `route_id`
-### User_Workouts
+### `User_Workouts`
 | **column name**  |  **data type** | **details**                |
 |------------------|----------------|----------------------------
 | `id`             |  integer       | not null, primary key      |
@@ -52,7 +52,7 @@
 | `route_id`       |  integer       | not null, indexed          | 
 * index on `user_id`
 * index on `route_id`
-### Comments
+### `Comments`
 | **column name**  |  **data type** | **details**                |
 |------------------|----------------|----------------------------
 | `id`             |  integer       | not null, primary key      |
@@ -60,7 +60,7 @@
 | `workout_id`     |  integer       | not null, indexed          | 
 | `body`           |  text          | not null                   | 
 * index on `user_id`
-### User_comments
+### `User_comments`
 | **column name**  |  **data type** | **details**                |
 |------------------|----------------|----------------------------
 | `id`             |  integer       | not null, primary key      |
