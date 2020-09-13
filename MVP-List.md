@@ -18,11 +18,11 @@
 * Users are able to store their height, weight, and preferred gender. These stats are used to calculate average biometrics. 
 * Every week users will be able to see their total workout stats, including calories burned and average miles per hour.
 * Users will be able to see the stats for a single workout, broken down. 
-### 7. Friends (9/30/2020 1 day)
-* Users can follow a friend. 
-* Users are able to see the workouts that their friends have done. 
-### 8. Workout Comments (10/01/2020 1 day)
-* Other users are able to leave comments on their friends individual workouts. 
-### 9. Social Feed (10/02/2020 1 day)
-* Users are able to see a feed of comments that friends have left for them. 
+ 
 ### 10. Production README(10/02/202 0.5 days)
+**Bonus Features**
+* Users can follow/unfollow other users. 
+* Users can see your friend's workouts. 
+* Users will be able to comment on a user's workouts. 
+* Users will have a feed of your friend's workouts. Ordered by recency. 
+* Users will be able to see what comments have been left for their workouts. 
