@@ -18,4 +18,10 @@
 * `DELETE /api/routes/:id` - delete a route
 ### `workouts`
 * `POST /api/workouts` - create a new workout
-* `DELETE /api/workouts` - delete a workout. 
+* `DELETE /api/workouts` - delete a workout
+### `workout_comments`
+* `POST /api/workouts/:id/comments` - create a new comment
+* `DELETE /api/workouts/:id/comments` - delete a comment
+
+
+
