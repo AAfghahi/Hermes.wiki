@@ -61,7 +61,6 @@
 | `body`           |  text          | not null                   | 
 * index on `user_id`
 ### User_comments
-### Comments
 | **column name**  |  **data type** | **details**                |
 |------------------|----------------|----------------------------
 | `id`             |  integer       | not null, primary key      |
