@@ -6,7 +6,7 @@ Welcome to the Hermes wiki!
 * [MVP List](https://github.com/AAfghahi/Hermes/wiki/MVP-List)
 * [Sample State](https://github.com/AAfghahi/Hermes/wiki/Schema)
 * [Schema](https://github.com/AAfghahi/Hermes/wiki/Schema)
-* Frontend routes and components
+* [Frontend routes and Components](https://github.com/AAfghahi/Hermes/wiki/Frontend-Routes)
 
 
 https://www.framer.com/motion/
