@@ -4,26 +4,28 @@
      1: {  
        id: 1,
        username: gvwells,
-       first name: Gaylynn,
-       last name: Wells,
+       first_name: Gaylynn,
+       last_name: Wells,
        gender: F,
        age: 32,
+       weight: 110 (this is a guess, Gaylynn, don't get mad)
        email: gvwells@email.com,
        location: @40.6781078,-73.963494,
-       workouts: [1,3],
-       routes created: [2]
+       workout_id: [1,3],
+       route_id: [2]
      },
      2: {
        id: 2,
        username: A_Suri,
-       first name: Arash 
-       last name: Afghahi
+       first_name: Arash 
+       last_name: Afghahi
        gender: M,
        age: 32,
+       weight: 155,
        email: arash.afghahi@email.com,
        location: @40.6781078,-73.963494,
-       workouts: [2],
-       routes created: [1]
+       workout_id: [2],
+       route_id: [1]
      }
        },
        workouts: {
@@ -38,7 +40,7 @@
        type: biking,
        body: 'bike ride to the park'
        image_url: 'www.google.com'
-       route id: (optional)
+       route_id: (optional)
      },
      2: {
        id: 2,
@@ -51,11 +53,10 @@
        type: biking,
        body: (optional)
        image_url: 'www.google.com'
-       route id: (optional)
+       route_id: (optional)
      },
      3: {
        id: 3,
-       user_id: 1,
        title: "sunday morning run", 
        athlete_id: 1,
        date: 09-13-2020,
