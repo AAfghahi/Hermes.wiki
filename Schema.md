@@ -35,13 +35,13 @@
 | `start_latitude` |  double/decimal| not null                   |
 | `end_longitude`  |  double/decimal| not null,                  |
 | `end_latitude`   |  double/decimal| not null                   |    
-| `route name`     |  string        | not null, indexed          | 
-| `activity_type`  |  string        | not null, indexed          |  
-| `description`    |  text          | not null, indexed          | 
-| `distance`       |  integer       | not null, indexed          |
-| `elevation`      |  integer       | not null, indexed          |
-| `estimated_time` |  datetime      | not null, indexed          |  
-| `user_id`        |  integer       | not null, indexed          | 
+| `route name`     |  string        | not null                   | 
+| `activity_type`  |  string        | not null                   |  
+| `description`    |  text          | not null                   | 
+| `distance`       |  integer       | not null                   |
+| `elevation`      |  integer       | not null                   |
+| `estimated_time` |  datetime      | not null                   | 
+| `user_id`        |  integer       | not null                   | 
 | `created_at`     |  datetime      | not null                   |  
 | `updated_at`     |  datetime      | not null                   | 
 
