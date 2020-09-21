@@ -6,9 +6,10 @@
        username: gvwells,
        first_name: Gaylynn,
        last_name: Wells,
+       birthday: 04/04/1988,
        gender: F,
        age: 32,
-       weight: 110 (this is a guess, Gaylynn, don't get mad)
+       weight: 110,
        email: gvwells@email.com,
        location: @40.6781078,-73.963494,
        workout_id: [1,3],
@@ -17,8 +18,9 @@
      2: {
        id: 2,
        username: A_Suri,
-       first_name: Arash 
-       last_name: Afghahi
+       first_name: Arash, 
+       last_name: Afghahi,
+       birthday: 02/17/1988,
        gender: M,
        age: 32,
        weight: 155,
@@ -34,11 +36,11 @@
        athlete_id: 1,
        title: "date night bike ride", 
        date: 09-12-2020,
-       time: 00:20:57,
+       duration: 00:20:57,
        distance: 2.3,
        elevation: 350,
-       type: biking,
-       body: 'bike ride to the park'
+       sport: biking,
+       description: 'bike ride to the park'
        image_url: 'www.google.com'
        route_id: (optional)
      },
@@ -47,11 +49,11 @@
        title: "commute to work",
        athlete_id: 2,
        date: 06-24-2020,
-       time: 00:37:30,
+       duration: 00:37:30,
        distance: 7.1,
        elevation:-150,
-       type: biking,
-       body: (optional)
+       sport: biking,
+       description: (optional)
        image_url: 'www.google.com'
        route_id: (optional)
      },
@@ -60,11 +62,11 @@
        title: "sunday morning run", 
        athlete_id: 1,
        date: 09-13-2020,
-       time: 01:20:30,
+       duration: 01:20:30,
        distance: 8.1,
        elevation:500,
-       type: running,
-       body: 'two loops around prospect, run back'
+       sport: running,
+       description: 'two loops around prospect, run back'
        image_url: 'www.google.com'
        route id: 1
      }
@@ -73,8 +75,12 @@
      1: {
        id: 1,
        user_id: 1,
-       routeName: 'Prospect park loop'
+       routeName: 'Prospect park loop',
        estimatedTime: 1:00:00,
+       startLocation: @40.6781078,-73.963494,
+       endLocation: @35,-70.963494,
+       acitivityType: running,
+       description: (optional),
        distance: 6.2,
        elevation: 500,
        image_url: 'www.google.com',
