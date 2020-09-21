@@ -3,7 +3,6 @@ Components are as follows:
   * `App`
      * `NavBar`
      * `main`
-     * `Footer`
 
 * `/`
   * `Splash`
@@ -16,6 +15,10 @@ Components are as follows:
     * `RoutesIndexItem`
 * `/routes/new`
   * `New Routes Form`
+    * `Sidebar`
+    * `Map`
+       * `Save Form Modal`
+    * `Footer`
 * `/routes/edit`
   * `Edit Routes Form`
 * `/routes/:routeId`
