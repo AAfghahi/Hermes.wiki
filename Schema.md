@@ -16,9 +16,9 @@
 | `first_name`     |  string        | not null                   | 
 | `last_name`      |  string        | not null                   | 
 | `gender`         |  string        | not null                   | 
-| `age`            |  datetime      | not null, indexed, unique  |
-| `weight`         |  integer       | not null, indexed, unique  |
-| `height`         |  integer       | not null, indexed, unique  | 
+| `age`            |  datetime      | not null                   |
+| `weight`         |  integer       | not null                   |
+| `height`         |  integer       | not null                   | 
 | `location`       |  double/decimal| not null                   | 
 | `created_at`     |  datetime      | not null                   |  
 | `updated_at`     |  datetime      | not null                   | 
