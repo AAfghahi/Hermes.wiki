@@ -21,7 +21,7 @@
 * `GET /api/workouts/:id` - finds a specific workout. 
 * `POST /api/workouts` - create a new workout
 * `PATCH /api/workout/:id` - edit a workout
-* `DELETE /api/workouts` - delete a workout
+* `DELETE /api/workouts/:id` - delete a workout
 ### `workout_comments`
 * `POST /api/workouts/:id/comments` - create a new comment
 * `PATCH /api/workouts/:id/comments` - edit a comment
